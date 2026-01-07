@@ -1,0 +1,15 @@
+# Virtual Environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Logs
+logs/*.log
+
+# Uploaded runtime files
+data/raw/uploaded_healthcare_data.csv
+
+# OS files
+.DS_Store
